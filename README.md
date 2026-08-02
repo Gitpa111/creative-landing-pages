@@ -1,5 +1,28 @@
-# Creative Landing Pages
+# Creative Landing Pages Collection
 
-A visual collection of responsive landing-page concepts for music, fitness, AI products and creative studios.
+A responsive front-end showcase featuring four distinct landing page concepts:
 
-Open `index.html` to view the collection.
+- Electronic music artist
+- Fitness coaching programme
+- AI startup
+- Specialty coffee brand
+
+## Features
+
+- Four visual directions in one project
+- Interactive concept tabs
+- Responsive desktop, tablet and mobile layouts
+- Dark mode
+- Conversion-focused page structure
+- Lightweight HTML, CSS and JavaScript
+- No framework or build step required
+
+## Portfolio context
+
+This project demonstrates visual versatility, responsive design, branding, layout systems and front-end implementation. It supports the main portfolio at:
+
+https://paolobarranca.com
+
+## Author
+
+Paolo Barranca

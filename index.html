@@ -1,1 +1,135 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Creative Landing Pages</title><link rel="stylesheet" href="styles.css"></head><body><header><a class="logo" href="#">LANDING/LAB</a><nav><a href="#collection">Collection</a><a href="https://paolobarranca.com">Portfolio</a></nav></header><main><section class="hero"><p>RESPONSIVE DESIGN COLLECTION</p><h1>Landing pages with a point of view.</h1><span>Four visual directions for creators, products and modern brands.</span></section><section id="collection" class="collection"><a class="card music" href="pages/music.html"><b>01</b><div><small>MUSIC</small><h2>Artist Release</h2></div></a><a class="card fitness" href="pages/fitness.html"><b>02</b><div><small>FITNESS</small><h2>Coach Programme</h2></div></a><a class="card ai" href="pages/ai.html"><b>03</b><div><small>TECH</small><h2>AI Product</h2></div></a><a class="card studio" href="pages/studio.html"><b>04</b><div><small>CREATIVE</small><h2>Design Studio</h2></div></a></section></main><footer>Built as a public front-end demonstration.</footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A responsive collection of creative landing page concepts built with HTML, CSS and JavaScript.">
+  <title>Creative Landing Pages — Paolo Barranca</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="#home" class="brand">PB<span>LAB</span></a>
+    <nav>
+      <a href="#work">Concepts</a>
+      <a href="#process">Process</a>
+      <a href="https://paolobarranca.com" target="_blank" rel="noreferrer">Portfolio</a>
+    </nav>
+    <button id="themeToggle" aria-label="Toggle theme">☾</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">CREATIVE FRONT-END SHOWCASE</span>
+        <h1>Four landing pages. Four industries. One flexible design system.</h1>
+        <p>A public demo collection showing responsive design, storytelling, conversion-focused layout and interactive front-end development.</p>
+        <div class="hero-actions">
+          <a class="primary" href="#work">Explore concepts</a>
+          <a class="secondary" href="https://paolobarranca.com" target="_blank" rel="noreferrer">Visit main portfolio</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="card card-one">MUSIC</div>
+        <div class="card card-two">FITNESS</div>
+        <div class="card card-three">AI</div>
+        <div class="card card-four">COFFEE</div>
+      </div>
+    </section>
+
+    <section class="showcase" id="work">
+      <div class="section-heading">
+        <span class="eyebrow">SELECT A CONCEPT</span>
+        <h2>Responsive landing page collection</h2>
+        <p>Each concept uses a different visual direction while keeping accessibility, clarity and conversion in focus.</p>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-target="music">Music</button>
+        <button class="tab" data-target="fitness">Fitness</button>
+        <button class="tab" data-target="ai">AI Startup</button>
+        <button class="tab" data-target="coffee">Coffee</button>
+      </div>
+
+      <section class="concept active-concept music" id="music">
+        <div class="concept-nav"><strong>VELVET//SIGNAL</strong><span>Listen · Tour · Contact</span></div>
+        <div class="concept-body">
+          <div>
+            <span class="tag">NEW RELEASE</span>
+            <h3>Electronic music with cinematic tension.</h3>
+            <p>Immersive sound, sharp visual identity and a live experience built for late-night rooms.</p>
+            <div class="concept-actions"><button>Play latest track</button><button class="ghost">View tour dates</button></div>
+          </div>
+          <div class="vinyl"><span>VS</span></div>
+        </div>
+        <div class="stats-strip"><span><b>1.4M</b> streams</span><span><b>28</b> cities</span><span><b>42K</b> followers</span></div>
+      </section>
+
+      <section class="concept fitness" id="fitness">
+        <div class="concept-nav"><strong>FORM/01</strong><span>Method · Results · Start</span></div>
+        <div class="concept-body">
+          <div>
+            <span class="tag">10-WEEK SYSTEM</span>
+            <h3>Build strength that carries into real life.</h3>
+            <p>Structured coaching for posture, movement quality, strength and sustainable progress.</p>
+            <div class="concept-actions"><button>Start your programme</button><button class="ghost">See transformations</button></div>
+          </div>
+          <div class="fitness-shape"><span>MOVE<br>BETTER</span></div>
+        </div>
+        <div class="stats-strip"><span><b>100+</b> clients</span><span><b>10</b> weeks</span><span><b>3</b> coaching pillars</span></div>
+      </section>
+
+      <section class="concept ai" id="ai">
+        <div class="concept-nav"><strong>NEXORA AI</strong><span>Product · Use cases · Pricing</span></div>
+        <div class="concept-body">
+          <div>
+            <span class="tag">AI WORKFLOW PLATFORM</span>
+            <h3>Turn repetitive work into intelligent systems.</h3>
+            <p>Plan, automate and optimise creative workflows from one focused workspace.</p>
+            <div class="concept-actions"><button>Try the demo</button><button class="ghost">Watch overview</button></div>
+          </div>
+          <div class="ai-orbit"><i></i><i></i><span>AI</span></div>
+        </div>
+        <div class="stats-strip"><span><b>62%</b> faster</span><span><b>18</b> integrations</span><span><b>24/7</b> automation</span></div>
+      </section>
+
+      <section class="concept coffee" id="coffee">
+        <div class="concept-nav"><strong>NOIR ROASTERS</strong><span>Shop · Story · Visit</span></div>
+        <div class="concept-body">
+          <div>
+            <span class="tag">SMALL-BATCH COFFEE</span>
+            <h3>Dark roast. Clean finish. Zero compromise.</h3>
+            <p>Ethically sourced beans, roasted in small batches for a bold and balanced cup.</p>
+            <div class="concept-actions"><button>Shop the collection</button><button class="ghost">Find our café</button></div>
+          </div>
+          <div class="coffee-cup"><span>NR</span></div>
+        </div>
+        <div class="stats-strip"><span><b>12</b> origins</span><span><b>48h</b> roast-to-ship</span><span><b>4.9</b> average rating</span></div>
+      </section>
+    </section>
+
+    <section class="process" id="process">
+      <div class="section-heading">
+        <span class="eyebrow">DESIGN PROCESS</span>
+        <h2>Built to demonstrate adaptable creative thinking</h2>
+      </div>
+      <div class="process-grid">
+        <article><span>01</span><h3>Positioning</h3><p>Define the audience, offer and emotional promise before designing the page.</p></article>
+        <article><span>02</span><h3>Visual direction</h3><p>Build a distinct art direction suited to the brand rather than reusing one generic template.</p></article>
+        <article><span>03</span><h3>Conversion flow</h3><p>Structure each page around a clear hierarchy, proof points and focused calls to action.</p></article>
+        <article><span>04</span><h3>Responsive build</h3><p>Use lightweight HTML, CSS and JavaScript that works across desktop, tablet and mobile.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Creative landing page collection by Paolo Barranca</span>
+    <a href="https://paolobarranca.com" target="_blank" rel="noreferrer">paolobarranca.com</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
